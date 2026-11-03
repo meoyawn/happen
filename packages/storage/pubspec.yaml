@@ -10,3 +10,4 @@ dependencies:
   crypto: ^3.0.6
   protocol: any
   telemetry: any
+  openai: any
