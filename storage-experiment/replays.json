@@ -1,0 +1,792 @@
+{
+  "started": "2026-11-03T14:57:20.578633Z",
+  "sourceLiveRun": "pi/live-4",
+  "taskID": "01a1a1d9-ec39-74eb-8605-01df335f5598",
+  "tape": "/Users/meoyawn/Developer/happen/.local/storage-architectures/pi/live-4/capture/01a1a1d9-ec39-74eb-8605-01df335f5598.jsonl",
+  "tapeSha256": "74d85612ece8ab12ae23063211c78ad5741f9f1f1cd52fc9aa3319cb51f078f8",
+  "sourceSha256": {
+    "pi": "19efcae1ca48cf647c945e1610103eaf9d11aaaa45add951fa4bfe9db262778b",
+    "opencode": "0b0a25f09f1ef11b35a408d6ade9cd9aaa21978aeefb9ad6d3269feaa277972d",
+    "codex": "3000b2d8b3d7f87c05539a8b4b6e7a083194a28e9e594793a6dae53144407245"
+  },
+  "warmupsPerVariant": 1,
+  "measuredRunsPerVariant": 7,
+  "implementationCommits": {
+    "pi": "ae6dd58c39c62ea88e98ff36487faa31d4e2092e",
+    "opencode": "f08a02e23614ce47296ddef3db07725457101d7c",
+    "codex": "9a97d44719aac9c0d754d2db1438ec50adabdc0e"
+  },
+  "freshDartVmPerRun": true,
+  "runs": [
+    {
+      "variant": "pi",
+      "round": 0,
+      "warmup": true,
+      "output": "/Users/meoyawn/Developer/happen/.local/storage-architectures/pi/warmup-v3",
+      "command": [
+        "dart",
+        "run",
+        "tool/storage_benchmark.dart",
+        "/Users/meoyawn/Developer/happen/.local/storage-architectures/pi/live-4/capture/01a1a1d9-ec39-74eb-8605-01df335f5598.jsonl",
+        "01a1a1d9-ec39-74eb-8605-01df335f5598",
+        "/Users/meoyawn/Developer/happen/.local/storage-architectures/pi/warmup-v3"
+      ],
+      "exitCode": 0,
+      "validation": {
+        "operations": {
+          "metadata": 12,
+          "append": 103,
+          "tool_runtime.start": 1,
+          "session.prepare": 1,
+          "context": 1,
+          "kv.get": 1,
+          "append_batch": 27
+        },
+        "tapeSha256": "74d85612ece8ab12ae23063211c78ad5741f9f1f1cd52fc9aa3319cb51f078f8",
+        "modelSha256": "51302fa3762392622f7120be3f26d0acdde47cd73f5943ef319122a08ba1115f",
+        "modelItems": 63,
+        "sourceThrough": 156,
+        "elapsedMs": 401,
+        "reopen": "passed"
+      }
+    },
+    {
+      "variant": "opencode",
+      "round": 0,
+      "warmup": true,
+      "output": "/Users/meoyawn/Developer/happen/.local/storage-architectures/opencode/warmup-v3",
+      "command": [
+        "dart",
+        "run",
+        "tool/storage_benchmark.dart",
+        "/Users/meoyawn/Developer/happen/.local/storage-architectures/pi/live-4/capture/01a1a1d9-ec39-74eb-8605-01df335f5598.jsonl",
+        "01a1a1d9-ec39-74eb-8605-01df335f5598",
+        "/Users/meoyawn/Developer/happen/.local/storage-architectures/opencode/warmup-v3"
+      ],
+      "exitCode": 0,
+      "validation": {
+        "operations": {
+          "metadata": 12,
+          "append": 103,
+          "tool_runtime.start": 1,
+          "session.prepare": 1,
+          "context": 1,
+          "kv.get": 1,
+          "append_batch": 27
+        },
+        "tapeSha256": "74d85612ece8ab12ae23063211c78ad5741f9f1f1cd52fc9aa3319cb51f078f8",
+        "modelSha256": "51302fa3762392622f7120be3f26d0acdde47cd73f5943ef319122a08ba1115f",
+        "modelItems": 63,
+        "sourceThrough": 156,
+        "elapsedMs": 365,
+        "reopen": "passed"
+      }
+    },
+    {
+      "variant": "codex",
+      "round": 0,
+      "warmup": true,
+      "output": "/Users/meoyawn/Developer/happen/.local/storage-architectures/codex/warmup-v3",
+      "command": [
+        "dart",
+        "run",
+        "tool/storage_benchmark.dart",
+        "/Users/meoyawn/Developer/happen/.local/storage-architectures/pi/live-4/capture/01a1a1d9-ec39-74eb-8605-01df335f5598.jsonl",
+        "01a1a1d9-ec39-74eb-8605-01df335f5598",
+        "/Users/meoyawn/Developer/happen/.local/storage-architectures/codex/warmup-v3"
+      ],
+      "exitCode": 0,
+      "validation": {
+        "operations": {
+          "metadata": 12,
+          "append": 103,
+          "tool_runtime.start": 1,
+          "session.prepare": 1,
+          "context": 1,
+          "kv.get": 1,
+          "append_batch": 27
+        },
+        "tapeSha256": "74d85612ece8ab12ae23063211c78ad5741f9f1f1cd52fc9aa3319cb51f078f8",
+        "modelSha256": "51302fa3762392622f7120be3f26d0acdde47cd73f5943ef319122a08ba1115f",
+        "modelItems": 63,
+        "sourceThrough": 156,
+        "elapsedMs": 260,
+        "reopen": "passed"
+      }
+    },
+    {
+      "variant": "opencode",
+      "round": 1,
+      "warmup": false,
+      "output": "/Users/meoyawn/Developer/happen/.local/storage-architectures/opencode/replay-v3-1",
+      "command": [
+        "dart",
+        "run",
+        "tool/storage_benchmark.dart",
+        "/Users/meoyawn/Developer/happen/.local/storage-architectures/pi/live-4/capture/01a1a1d9-ec39-74eb-8605-01df335f5598.jsonl",
+        "01a1a1d9-ec39-74eb-8605-01df335f5598",
+        "/Users/meoyawn/Developer/happen/.local/storage-architectures/opencode/replay-v3-1"
+      ],
+      "exitCode": 0,
+      "validation": {
+        "operations": {
+          "metadata": 12,
+          "append": 103,
+          "tool_runtime.start": 1,
+          "session.prepare": 1,
+          "context": 1,
+          "kv.get": 1,
+          "append_batch": 27
+        },
+        "tapeSha256": "74d85612ece8ab12ae23063211c78ad5741f9f1f1cd52fc9aa3319cb51f078f8",
+        "modelSha256": "51302fa3762392622f7120be3f26d0acdde47cd73f5943ef319122a08ba1115f",
+        "modelItems": 63,
+        "sourceThrough": 156,
+        "elapsedMs": 361,
+        "reopen": "passed"
+      }
+    },
+    {
+      "variant": "codex",
+      "round": 1,
+      "warmup": false,
+      "output": "/Users/meoyawn/Developer/happen/.local/storage-architectures/codex/replay-v3-1",
+      "command": [
+        "dart",
+        "run",
+        "tool/storage_benchmark.dart",
+        "/Users/meoyawn/Developer/happen/.local/storage-architectures/pi/live-4/capture/01a1a1d9-ec39-74eb-8605-01df335f5598.jsonl",
+        "01a1a1d9-ec39-74eb-8605-01df335f5598",
+        "/Users/meoyawn/Developer/happen/.local/storage-architectures/codex/replay-v3-1"
+      ],
+      "exitCode": 0,
+      "validation": {
+        "operations": {
+          "metadata": 12,
+          "append": 103,
+          "tool_runtime.start": 1,
+          "session.prepare": 1,
+          "context": 1,
+          "kv.get": 1,
+          "append_batch": 27
+        },
+        "tapeSha256": "74d85612ece8ab12ae23063211c78ad5741f9f1f1cd52fc9aa3319cb51f078f8",
+        "modelSha256": "51302fa3762392622f7120be3f26d0acdde47cd73f5943ef319122a08ba1115f",
+        "modelItems": 63,
+        "sourceThrough": 156,
+        "elapsedMs": 278,
+        "reopen": "passed"
+      }
+    },
+    {
+      "variant": "pi",
+      "round": 1,
+      "warmup": false,
+      "output": "/Users/meoyawn/Developer/happen/.local/storage-architectures/pi/replay-v3-1",
+      "command": [
+        "dart",
+        "run",
+        "tool/storage_benchmark.dart",
+        "/Users/meoyawn/Developer/happen/.local/storage-architectures/pi/live-4/capture/01a1a1d9-ec39-74eb-8605-01df335f5598.jsonl",
+        "01a1a1d9-ec39-74eb-8605-01df335f5598",
+        "/Users/meoyawn/Developer/happen/.local/storage-architectures/pi/replay-v3-1"
+      ],
+      "exitCode": 0,
+      "validation": {
+        "operations": {
+          "metadata": 12,
+          "append": 103,
+          "tool_runtime.start": 1,
+          "session.prepare": 1,
+          "context": 1,
+          "kv.get": 1,
+          "append_batch": 27
+        },
+        "tapeSha256": "74d85612ece8ab12ae23063211c78ad5741f9f1f1cd52fc9aa3319cb51f078f8",
+        "modelSha256": "51302fa3762392622f7120be3f26d0acdde47cd73f5943ef319122a08ba1115f",
+        "modelItems": 63,
+        "sourceThrough": 156,
+        "elapsedMs": 396,
+        "reopen": "passed"
+      }
+    },
+    {
+      "variant": "codex",
+      "round": 2,
+      "warmup": false,
+      "output": "/Users/meoyawn/Developer/happen/.local/storage-architectures/codex/replay-v3-2",
+      "command": [
+        "dart",
+        "run",
+        "tool/storage_benchmark.dart",
+        "/Users/meoyawn/Developer/happen/.local/storage-architectures/pi/live-4/capture/01a1a1d9-ec39-74eb-8605-01df335f5598.jsonl",
+        "01a1a1d9-ec39-74eb-8605-01df335f5598",
+        "/Users/meoyawn/Developer/happen/.local/storage-architectures/codex/replay-v3-2"
+      ],
+      "exitCode": 0,
+      "validation": {
+        "operations": {
+          "metadata": 12,
+          "append": 103,
+          "tool_runtime.start": 1,
+          "session.prepare": 1,
+          "context": 1,
+          "kv.get": 1,
+          "append_batch": 27
+        },
+        "tapeSha256": "74d85612ece8ab12ae23063211c78ad5741f9f1f1cd52fc9aa3319cb51f078f8",
+        "modelSha256": "51302fa3762392622f7120be3f26d0acdde47cd73f5943ef319122a08ba1115f",
+        "modelItems": 63,
+        "sourceThrough": 156,
+        "elapsedMs": 251,
+        "reopen": "passed"
+      }
+    },
+    {
+      "variant": "pi",
+      "round": 2,
+      "warmup": false,
+      "output": "/Users/meoyawn/Developer/happen/.local/storage-architectures/pi/replay-v3-2",
+      "command": [
+        "dart",
+        "run",
+        "tool/storage_benchmark.dart",
+        "/Users/meoyawn/Developer/happen/.local/storage-architectures/pi/live-4/capture/01a1a1d9-ec39-74eb-8605-01df335f5598.jsonl",
+        "01a1a1d9-ec39-74eb-8605-01df335f5598",
+        "/Users/meoyawn/Developer/happen/.local/storage-architectures/pi/replay-v3-2"
+      ],
+      "exitCode": 0,
+      "validation": {
+        "operations": {
+          "metadata": 12,
+          "append": 103,
+          "tool_runtime.start": 1,
+          "session.prepare": 1,
+          "context": 1,
+          "kv.get": 1,
+          "append_batch": 27
+        },
+        "tapeSha256": "74d85612ece8ab12ae23063211c78ad5741f9f1f1cd52fc9aa3319cb51f078f8",
+        "modelSha256": "51302fa3762392622f7120be3f26d0acdde47cd73f5943ef319122a08ba1115f",
+        "modelItems": 63,
+        "sourceThrough": 156,
+        "elapsedMs": 393,
+        "reopen": "passed"
+      }
+    },
+    {
+      "variant": "opencode",
+      "round": 2,
+      "warmup": false,
+      "output": "/Users/meoyawn/Developer/happen/.local/storage-architectures/opencode/replay-v3-2",
+      "command": [
+        "dart",
+        "run",
+        "tool/storage_benchmark.dart",
+        "/Users/meoyawn/Developer/happen/.local/storage-architectures/pi/live-4/capture/01a1a1d9-ec39-74eb-8605-01df335f5598.jsonl",
+        "01a1a1d9-ec39-74eb-8605-01df335f5598",
+        "/Users/meoyawn/Developer/happen/.local/storage-architectures/opencode/replay-v3-2"
+      ],
+      "exitCode": 0,
+      "validation": {
+        "operations": {
+          "metadata": 12,
+          "append": 103,
+          "tool_runtime.start": 1,
+          "session.prepare": 1,
+          "context": 1,
+          "kv.get": 1,
+          "append_batch": 27
+        },
+        "tapeSha256": "74d85612ece8ab12ae23063211c78ad5741f9f1f1cd52fc9aa3319cb51f078f8",
+        "modelSha256": "51302fa3762392622f7120be3f26d0acdde47cd73f5943ef319122a08ba1115f",
+        "modelItems": 63,
+        "sourceThrough": 156,
+        "elapsedMs": 353,
+        "reopen": "passed"
+      }
+    },
+    {
+      "variant": "pi",
+      "round": 3,
+      "warmup": false,
+      "output": "/Users/meoyawn/Developer/happen/.local/storage-architectures/pi/replay-v3-3",
+      "command": [
+        "dart",
+        "run",
+        "tool/storage_benchmark.dart",
+        "/Users/meoyawn/Developer/happen/.local/storage-architectures/pi/live-4/capture/01a1a1d9-ec39-74eb-8605-01df335f5598.jsonl",
+        "01a1a1d9-ec39-74eb-8605-01df335f5598",
+        "/Users/meoyawn/Developer/happen/.local/storage-architectures/pi/replay-v3-3"
+      ],
+      "exitCode": 0,
+      "validation": {
+        "operations": {
+          "metadata": 12,
+          "append": 103,
+          "tool_runtime.start": 1,
+          "session.prepare": 1,
+          "context": 1,
+          "kv.get": 1,
+          "append_batch": 27
+        },
+        "tapeSha256": "74d85612ece8ab12ae23063211c78ad5741f9f1f1cd52fc9aa3319cb51f078f8",
+        "modelSha256": "51302fa3762392622f7120be3f26d0acdde47cd73f5943ef319122a08ba1115f",
+        "modelItems": 63,
+        "sourceThrough": 156,
+        "elapsedMs": 423,
+        "reopen": "passed"
+      }
+    },
+    {
+      "variant": "opencode",
+      "round": 3,
+      "warmup": false,
+      "output": "/Users/meoyawn/Developer/happen/.local/storage-architectures/opencode/replay-v3-3",
+      "command": [
+        "dart",
+        "run",
+        "tool/storage_benchmark.dart",
+        "/Users/meoyawn/Developer/happen/.local/storage-architectures/pi/live-4/capture/01a1a1d9-ec39-74eb-8605-01df335f5598.jsonl",
+        "01a1a1d9-ec39-74eb-8605-01df335f5598",
+        "/Users/meoyawn/Developer/happen/.local/storage-architectures/opencode/replay-v3-3"
+      ],
+      "exitCode": 0,
+      "validation": {
+        "operations": {
+          "metadata": 12,
+          "append": 103,
+          "tool_runtime.start": 1,
+          "session.prepare": 1,
+          "context": 1,
+          "kv.get": 1,
+          "append_batch": 27
+        },
+        "tapeSha256": "74d85612ece8ab12ae23063211c78ad5741f9f1f1cd52fc9aa3319cb51f078f8",
+        "modelSha256": "51302fa3762392622f7120be3f26d0acdde47cd73f5943ef319122a08ba1115f",
+        "modelItems": 63,
+        "sourceThrough": 156,
+        "elapsedMs": 367,
+        "reopen": "passed"
+      }
+    },
+    {
+      "variant": "codex",
+      "round": 3,
+      "warmup": false,
+      "output": "/Users/meoyawn/Developer/happen/.local/storage-architectures/codex/replay-v3-3",
+      "command": [
+        "dart",
+        "run",
+        "tool/storage_benchmark.dart",
+        "/Users/meoyawn/Developer/happen/.local/storage-architectures/pi/live-4/capture/01a1a1d9-ec39-74eb-8605-01df335f5598.jsonl",
+        "01a1a1d9-ec39-74eb-8605-01df335f5598",
+        "/Users/meoyawn/Developer/happen/.local/storage-architectures/codex/replay-v3-3"
+      ],
+      "exitCode": 0,
+      "validation": {
+        "operations": {
+          "metadata": 12,
+          "append": 103,
+          "tool_runtime.start": 1,
+          "session.prepare": 1,
+          "context": 1,
+          "kv.get": 1,
+          "append_batch": 27
+        },
+        "tapeSha256": "74d85612ece8ab12ae23063211c78ad5741f9f1f1cd52fc9aa3319cb51f078f8",
+        "modelSha256": "51302fa3762392622f7120be3f26d0acdde47cd73f5943ef319122a08ba1115f",
+        "modelItems": 63,
+        "sourceThrough": 156,
+        "elapsedMs": 264,
+        "reopen": "passed"
+      }
+    },
+    {
+      "variant": "opencode",
+      "round": 4,
+      "warmup": false,
+      "output": "/Users/meoyawn/Developer/happen/.local/storage-architectures/opencode/replay-v3-4",
+      "command": [
+        "dart",
+        "run",
+        "tool/storage_benchmark.dart",
+        "/Users/meoyawn/Developer/happen/.local/storage-architectures/pi/live-4/capture/01a1a1d9-ec39-74eb-8605-01df335f5598.jsonl",
+        "01a1a1d9-ec39-74eb-8605-01df335f5598",
+        "/Users/meoyawn/Developer/happen/.local/storage-architectures/opencode/replay-v3-4"
+      ],
+      "exitCode": 0,
+      "validation": {
+        "operations": {
+          "metadata": 12,
+          "append": 103,
+          "tool_runtime.start": 1,
+          "session.prepare": 1,
+          "context": 1,
+          "kv.get": 1,
+          "append_batch": 27
+        },
+        "tapeSha256": "74d85612ece8ab12ae23063211c78ad5741f9f1f1cd52fc9aa3319cb51f078f8",
+        "modelSha256": "51302fa3762392622f7120be3f26d0acdde47cd73f5943ef319122a08ba1115f",
+        "modelItems": 63,
+        "sourceThrough": 156,
+        "elapsedMs": 355,
+        "reopen": "passed"
+      }
+    },
+    {
+      "variant": "codex",
+      "round": 4,
+      "warmup": false,
+      "output": "/Users/meoyawn/Developer/happen/.local/storage-architectures/codex/replay-v3-4",
+      "command": [
+        "dart",
+        "run",
+        "tool/storage_benchmark.dart",
+        "/Users/meoyawn/Developer/happen/.local/storage-architectures/pi/live-4/capture/01a1a1d9-ec39-74eb-8605-01df335f5598.jsonl",
+        "01a1a1d9-ec39-74eb-8605-01df335f5598",
+        "/Users/meoyawn/Developer/happen/.local/storage-architectures/codex/replay-v3-4"
+      ],
+      "exitCode": 0,
+      "validation": {
+        "operations": {
+          "metadata": 12,
+          "append": 103,
+          "tool_runtime.start": 1,
+          "session.prepare": 1,
+          "context": 1,
+          "kv.get": 1,
+          "append_batch": 27
+        },
+        "tapeSha256": "74d85612ece8ab12ae23063211c78ad5741f9f1f1cd52fc9aa3319cb51f078f8",
+        "modelSha256": "51302fa3762392622f7120be3f26d0acdde47cd73f5943ef319122a08ba1115f",
+        "modelItems": 63,
+        "sourceThrough": 156,
+        "elapsedMs": 253,
+        "reopen": "passed"
+      }
+    },
+    {
+      "variant": "pi",
+      "round": 4,
+      "warmup": false,
+      "output": "/Users/meoyawn/Developer/happen/.local/storage-architectures/pi/replay-v3-4",
+      "command": [
+        "dart",
+        "run",
+        "tool/storage_benchmark.dart",
+        "/Users/meoyawn/Developer/happen/.local/storage-architectures/pi/live-4/capture/01a1a1d9-ec39-74eb-8605-01df335f5598.jsonl",
+        "01a1a1d9-ec39-74eb-8605-01df335f5598",
+        "/Users/meoyawn/Developer/happen/.local/storage-architectures/pi/replay-v3-4"
+      ],
+      "exitCode": 0,
+      "validation": {
+        "operations": {
+          "metadata": 12,
+          "append": 103,
+          "tool_runtime.start": 1,
+          "session.prepare": 1,
+          "context": 1,
+          "kv.get": 1,
+          "append_batch": 27
+        },
+        "tapeSha256": "74d85612ece8ab12ae23063211c78ad5741f9f1f1cd52fc9aa3319cb51f078f8",
+        "modelSha256": "51302fa3762392622f7120be3f26d0acdde47cd73f5943ef319122a08ba1115f",
+        "modelItems": 63,
+        "sourceThrough": 156,
+        "elapsedMs": 393,
+        "reopen": "passed"
+      }
+    },
+    {
+      "variant": "codex",
+      "round": 5,
+      "warmup": false,
+      "output": "/Users/meoyawn/Developer/happen/.local/storage-architectures/codex/replay-v3-5",
+      "command": [
+        "dart",
+        "run",
+        "tool/storage_benchmark.dart",
+        "/Users/meoyawn/Developer/happen/.local/storage-architectures/pi/live-4/capture/01a1a1d9-ec39-74eb-8605-01df335f5598.jsonl",
+        "01a1a1d9-ec39-74eb-8605-01df335f5598",
+        "/Users/meoyawn/Developer/happen/.local/storage-architectures/codex/replay-v3-5"
+      ],
+      "exitCode": 0,
+      "validation": {
+        "operations": {
+          "metadata": 12,
+          "append": 103,
+          "tool_runtime.start": 1,
+          "session.prepare": 1,
+          "context": 1,
+          "kv.get": 1,
+          "append_batch": 27
+        },
+        "tapeSha256": "74d85612ece8ab12ae23063211c78ad5741f9f1f1cd52fc9aa3319cb51f078f8",
+        "modelSha256": "51302fa3762392622f7120be3f26d0acdde47cd73f5943ef319122a08ba1115f",
+        "modelItems": 63,
+        "sourceThrough": 156,
+        "elapsedMs": 264,
+        "reopen": "passed"
+      }
+    },
+    {
+      "variant": "pi",
+      "round": 5,
+      "warmup": false,
+      "output": "/Users/meoyawn/Developer/happen/.local/storage-architectures/pi/replay-v3-5",
+      "command": [
+        "dart",
+        "run",
+        "tool/storage_benchmark.dart",
+        "/Users/meoyawn/Developer/happen/.local/storage-architectures/pi/live-4/capture/01a1a1d9-ec39-74eb-8605-01df335f5598.jsonl",
+        "01a1a1d9-ec39-74eb-8605-01df335f5598",
+        "/Users/meoyawn/Developer/happen/.local/storage-architectures/pi/replay-v3-5"
+      ],
+      "exitCode": 0,
+      "validation": {
+        "operations": {
+          "metadata": 12,
+          "append": 103,
+          "tool_runtime.start": 1,
+          "session.prepare": 1,
+          "context": 1,
+          "kv.get": 1,
+          "append_batch": 27
+        },
+        "tapeSha256": "74d85612ece8ab12ae23063211c78ad5741f9f1f1cd52fc9aa3319cb51f078f8",
+        "modelSha256": "51302fa3762392622f7120be3f26d0acdde47cd73f5943ef319122a08ba1115f",
+        "modelItems": 63,
+        "sourceThrough": 156,
+        "elapsedMs": 436,
+        "reopen": "passed"
+      }
+    },
+    {
+      "variant": "opencode",
+      "round": 5,
+      "warmup": false,
+      "output": "/Users/meoyawn/Developer/happen/.local/storage-architectures/opencode/replay-v3-5",
+      "command": [
+        "dart",
+        "run",
+        "tool/storage_benchmark.dart",
+        "/Users/meoyawn/Developer/happen/.local/storage-architectures/pi/live-4/capture/01a1a1d9-ec39-74eb-8605-01df335f5598.jsonl",
+        "01a1a1d9-ec39-74eb-8605-01df335f5598",
+        "/Users/meoyawn/Developer/happen/.local/storage-architectures/opencode/replay-v3-5"
+      ],
+      "exitCode": 0,
+      "validation": {
+        "operations": {
+          "metadata": 12,
+          "append": 103,
+          "tool_runtime.start": 1,
+          "session.prepare": 1,
+          "context": 1,
+          "kv.get": 1,
+          "append_batch": 27
+        },
+        "tapeSha256": "74d85612ece8ab12ae23063211c78ad5741f9f1f1cd52fc9aa3319cb51f078f8",
+        "modelSha256": "51302fa3762392622f7120be3f26d0acdde47cd73f5943ef319122a08ba1115f",
+        "modelItems": 63,
+        "sourceThrough": 156,
+        "elapsedMs": 365,
+        "reopen": "passed"
+      }
+    },
+    {
+      "variant": "pi",
+      "round": 6,
+      "warmup": false,
+      "output": "/Users/meoyawn/Developer/happen/.local/storage-architectures/pi/replay-v3-6",
+      "command": [
+        "dart",
+        "run",
+        "tool/storage_benchmark.dart",
+        "/Users/meoyawn/Developer/happen/.local/storage-architectures/pi/live-4/capture/01a1a1d9-ec39-74eb-8605-01df335f5598.jsonl",
+        "01a1a1d9-ec39-74eb-8605-01df335f5598",
+        "/Users/meoyawn/Developer/happen/.local/storage-architectures/pi/replay-v3-6"
+      ],
+      "exitCode": 0,
+      "validation": {
+        "operations": {
+          "metadata": 12,
+          "append": 103,
+          "tool_runtime.start": 1,
+          "session.prepare": 1,
+          "context": 1,
+          "kv.get": 1,
+          "append_batch": 27
+        },
+        "tapeSha256": "74d85612ece8ab12ae23063211c78ad5741f9f1f1cd52fc9aa3319cb51f078f8",
+        "modelSha256": "51302fa3762392622f7120be3f26d0acdde47cd73f5943ef319122a08ba1115f",
+        "modelItems": 63,
+        "sourceThrough": 156,
+        "elapsedMs": 430,
+        "reopen": "passed"
+      }
+    },
+    {
+      "variant": "opencode",
+      "round": 6,
+      "warmup": false,
+      "output": "/Users/meoyawn/Developer/happen/.local/storage-architectures/opencode/replay-v3-6",
+      "command": [
+        "dart",
+        "run",
+        "tool/storage_benchmark.dart",
+        "/Users/meoyawn/Developer/happen/.local/storage-architectures/pi/live-4/capture/01a1a1d9-ec39-74eb-8605-01df335f5598.jsonl",
+        "01a1a1d9-ec39-74eb-8605-01df335f5598",
+        "/Users/meoyawn/Developer/happen/.local/storage-architectures/opencode/replay-v3-6"
+      ],
+      "exitCode": 0,
+      "validation": {
+        "operations": {
+          "metadata": 12,
+          "append": 103,
+          "tool_runtime.start": 1,
+          "session.prepare": 1,
+          "context": 1,
+          "kv.get": 1,
+          "append_batch": 27
+        },
+        "tapeSha256": "74d85612ece8ab12ae23063211c78ad5741f9f1f1cd52fc9aa3319cb51f078f8",
+        "modelSha256": "51302fa3762392622f7120be3f26d0acdde47cd73f5943ef319122a08ba1115f",
+        "modelItems": 63,
+        "sourceThrough": 156,
+        "elapsedMs": 358,
+        "reopen": "passed"
+      }
+    },
+    {
+      "variant": "codex",
+      "round": 6,
+      "warmup": false,
+      "output": "/Users/meoyawn/Developer/happen/.local/storage-architectures/codex/replay-v3-6",
+      "command": [
+        "dart",
+        "run",
+        "tool/storage_benchmark.dart",
+        "/Users/meoyawn/Developer/happen/.local/storage-architectures/pi/live-4/capture/01a1a1d9-ec39-74eb-8605-01df335f5598.jsonl",
+        "01a1a1d9-ec39-74eb-8605-01df335f5598",
+        "/Users/meoyawn/Developer/happen/.local/storage-architectures/codex/replay-v3-6"
+      ],
+      "exitCode": 0,
+      "validation": {
+        "operations": {
+          "metadata": 12,
+          "append": 103,
+          "tool_runtime.start": 1,
+          "session.prepare": 1,
+          "context": 1,
+          "kv.get": 1,
+          "append_batch": 27
+        },
+        "tapeSha256": "74d85612ece8ab12ae23063211c78ad5741f9f1f1cd52fc9aa3319cb51f078f8",
+        "modelSha256": "51302fa3762392622f7120be3f26d0acdde47cd73f5943ef319122a08ba1115f",
+        "modelItems": 63,
+        "sourceThrough": 156,
+        "elapsedMs": 261,
+        "reopen": "passed"
+      }
+    },
+    {
+      "variant": "opencode",
+      "round": 7,
+      "warmup": false,
+      "output": "/Users/meoyawn/Developer/happen/.local/storage-architectures/opencode/replay-v3-7",
+      "command": [
+        "dart",
+        "run",
+        "tool/storage_benchmark.dart",
+        "/Users/meoyawn/Developer/happen/.local/storage-architectures/pi/live-4/capture/01a1a1d9-ec39-74eb-8605-01df335f5598.jsonl",
+        "01a1a1d9-ec39-74eb-8605-01df335f5598",
+        "/Users/meoyawn/Developer/happen/.local/storage-architectures/opencode/replay-v3-7"
+      ],
+      "exitCode": 0,
+      "validation": {
+        "operations": {
+          "metadata": 12,
+          "append": 103,
+          "tool_runtime.start": 1,
+          "session.prepare": 1,
+          "context": 1,
+          "kv.get": 1,
+          "append_batch": 27
+        },
+        "tapeSha256": "74d85612ece8ab12ae23063211c78ad5741f9f1f1cd52fc9aa3319cb51f078f8",
+        "modelSha256": "51302fa3762392622f7120be3f26d0acdde47cd73f5943ef319122a08ba1115f",
+        "modelItems": 63,
+        "sourceThrough": 156,
+        "elapsedMs": 365,
+        "reopen": "passed"
+      }
+    },
+    {
+      "variant": "codex",
+      "round": 7,
+      "warmup": false,
+      "output": "/Users/meoyawn/Developer/happen/.local/storage-architectures/codex/replay-v3-7",
+      "command": [
+        "dart",
+        "run",
+        "tool/storage_benchmark.dart",
+        "/Users/meoyawn/Developer/happen/.local/storage-architectures/pi/live-4/capture/01a1a1d9-ec39-74eb-8605-01df335f5598.jsonl",
+        "01a1a1d9-ec39-74eb-8605-01df335f5598",
+        "/Users/meoyawn/Developer/happen/.local/storage-architectures/codex/replay-v3-7"
+      ],
+      "exitCode": 0,
+      "validation": {
+        "operations": {
+          "metadata": 12,
+          "append": 103,
+          "tool_runtime.start": 1,
+          "session.prepare": 1,
+          "context": 1,
+          "kv.get": 1,
+          "append_batch": 27
+        },
+        "tapeSha256": "74d85612ece8ab12ae23063211c78ad5741f9f1f1cd52fc9aa3319cb51f078f8",
+        "modelSha256": "51302fa3762392622f7120be3f26d0acdde47cd73f5943ef319122a08ba1115f",
+        "modelItems": 63,
+        "sourceThrough": 156,
+        "elapsedMs": 283,
+        "reopen": "passed"
+      }
+    },
+    {
+      "variant": "pi",
+      "round": 7,
+      "warmup": false,
+      "output": "/Users/meoyawn/Developer/happen/.local/storage-architectures/pi/replay-v3-7",
+      "command": [
+        "dart",
+        "run",
+        "tool/storage_benchmark.dart",
+        "/Users/meoyawn/Developer/happen/.local/storage-architectures/pi/live-4/capture/01a1a1d9-ec39-74eb-8605-01df335f5598.jsonl",
+        "01a1a1d9-ec39-74eb-8605-01df335f5598",
+        "/Users/meoyawn/Developer/happen/.local/storage-architectures/pi/replay-v3-7"
+      ],
+      "exitCode": 0,
+      "validation": {
+        "operations": {
+          "metadata": 12,
+          "append": 103,
+          "tool_runtime.start": 1,
+          "session.prepare": 1,
+          "context": 1,
+          "kv.get": 1,
+          "append_batch": 27
+        },
+        "tapeSha256": "74d85612ece8ab12ae23063211c78ad5741f9f1f1cd52fc9aa3319cb51f078f8",
+        "modelSha256": "51302fa3762392622f7120be3f26d0acdde47cd73f5943ef319122a08ba1115f",
+        "modelItems": 63,
+        "sourceThrough": 156,
+        "elapsedMs": 408,
+        "reopen": "passed"
+      }
+    }
+  ],
+  "completed": "2026-11-03T14:59:45.697925Z",
+  "sameModelContext": true
+}
