@@ -1,0 +1,121 @@
+{
+  "started": "2026-11-03T14:39:03.733917Z",
+  "variants": {
+    "pi": {
+      "tests": {
+        "exitCode": 0,
+        "command": [
+          "dart",
+          "test",
+          "packages/storage/test/architecture",
+          "--reporter",
+          "json"
+        ],
+        "passed": 37
+      },
+      "analyze": {
+        "exitCode": 0,
+        "command": [
+          "dart",
+          "analyze",
+          "packages/storage",
+          "packages/cli",
+          "tool/storage_benchmark.dart",
+          "tool/storage_correctness_replay.dart"
+        ]
+      },
+      "tape": {
+        "exitCode": 0,
+        "command": [
+          "dart",
+          "run",
+          "tool/storage_correctness_replay.dart",
+          "/Users/meoyawn/Developer/happen/.local/storage-architectures/pi/live-1/capture/01a1a18e-30e3-7777-8421-aa69c2d47582.jsonl"
+        ],
+        "validation": {
+          "correctnessReplay": "passed",
+          "operations": 146,
+          "modelSha256": "70bb0fa7ce708a841464c2b21d67edf6bfbf6dca1433b6aa0863602fb3bbc62b"
+        }
+      }
+    },
+    "opencode": {
+      "tests": {
+        "exitCode": 0,
+        "command": [
+          "dart",
+          "test",
+          "packages/storage/test/architecture",
+          "--reporter",
+          "json"
+        ],
+        "passed": 20
+      },
+      "analyze": {
+        "exitCode": 0,
+        "command": [
+          "dart",
+          "analyze",
+          "packages/storage",
+          "packages/cli",
+          "tool/storage_benchmark.dart",
+          "tool/storage_correctness_replay.dart"
+        ]
+      },
+      "tape": {
+        "exitCode": 0,
+        "command": [
+          "dart",
+          "run",
+          "tool/storage_correctness_replay.dart",
+          "/Users/meoyawn/Developer/happen/.local/storage-architectures/pi/live-1/capture/01a1a18e-30e3-7777-8421-aa69c2d47582.jsonl"
+        ],
+        "validation": {
+          "correctnessReplay": "passed",
+          "operations": 146,
+          "modelSha256": "70bb0fa7ce708a841464c2b21d67edf6bfbf6dca1433b6aa0863602fb3bbc62b"
+        }
+      }
+    },
+    "codex": {
+      "tests": {
+        "exitCode": 0,
+        "command": [
+          "dart",
+          "test",
+          "packages/storage/test/architecture",
+          "--reporter",
+          "json"
+        ],
+        "passed": 22
+      },
+      "analyze": {
+        "exitCode": 0,
+        "command": [
+          "dart",
+          "analyze",
+          "packages/storage",
+          "packages/cli",
+          "tool/storage_benchmark.dart",
+          "tool/storage_correctness_replay.dart"
+        ]
+      },
+      "tape": {
+        "exitCode": 0,
+        "command": [
+          "dart",
+          "run",
+          "tool/storage_correctness_replay.dart",
+          "/Users/meoyawn/Developer/happen/.local/storage-architectures/pi/live-1/capture/01a1a18e-30e3-7777-8421-aa69c2d47582.jsonl"
+        ],
+        "validation": {
+          "correctnessReplay": "passed",
+          "operations": 146,
+          "modelSha256": "70bb0fa7ce708a841464c2b21d67edf6bfbf6dca1433b6aa0863602fb3bbc62b"
+        }
+      }
+    }
+  },
+  "completed": "2026-11-03T14:39:16.371589Z",
+  "sameModelContext": true
+}
